@@ -26,10 +26,11 @@ python3 portScanner.py scanme.nmap.org --ports 1-10000
 ```
 
 Output:
+```
 Port 22 is open -> SSH
 Port 80 is open -> HTTP
 Port 9929 is open -> unknown service
-
+```
 
 If `--ports` is omitted, the scanner defaults to ports 1-1000.
 
